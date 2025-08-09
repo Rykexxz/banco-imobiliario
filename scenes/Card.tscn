@@ -1,0 +1,53 @@
+[gd_scene load_steps=4 format=3 uid="uid://b3103g5i82p0q"]
+
+[ext_resource type="Script" uid="uid://dusqqrpn82rdp" path="res://scripts/control_1.gd" id="1_pgkjm"]
+[ext_resource type="FontFile" uid="uid://bsfcykw7048mp" path="res://assets/fonts/HALTER__.ttf" id="1_x4sjo"]
+[ext_resource type="FontFile" uid="uid://se53oj4obcvx" path="res://assets/fonts/Bungee-Regular.ttf" id="2_pgkjm"]
+
+[node name="Card" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_pgkjm")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 0
+offset_right = 400.0
+offset_bottom = 225.0
+
+[node name="Label2" type="Label" parent="Panel"]
+layout_mode = 0
+offset_top = 165.0
+offset_right = 400.0
+offset_bottom = 210.0
+theme_override_fonts/font = ExtResource("1_x4sjo")
+theme_override_font_sizes/font_size = 22
+text = "0006 1944 2020 7979"
+horizontal_alignment = 1
+
+[node name="Label4" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 15.0
+offset_right = 395.0
+offset_bottom = 37.0
+theme_override_fonts/font = ExtResource("2_pgkjm")
+text = "nubank"
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 108.0
+offset_top = 73.0
+offset_right = 393.0
+offset_bottom = 126.0
+theme_override_fonts/font = ExtResource("2_pgkjm")
+theme_override_font_sizes/font_size = 40
+text = "RYKEXXZ"
+horizontal_alignment = 1
+
+[node name="Panel" type="Panel" parent="Panel"]
+layout_mode = 0
+offset_left = 35.0
+offset_top = 75.0
+offset_right = 105.0
+offset_bottom = 125.0

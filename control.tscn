@@ -1,0 +1,76 @@
+[gd_scene load_steps=4 format=3 uid="uid://dej0n3e5epa0s"]
+
+[ext_resource type="Script" uid="uid://xkybtopfmd8n" path="res://scripts/classes/dice.gd" id="1_0fbet"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0fbet"]
+bg_color = Color(0.03, 0.03, 0.03, 1)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(0, 0, 0, 1)
+border_blend = true
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qtu10"]
+bg_color = Color(0.1344, 0.3872, 0.64, 1)
+border_width_left = 20
+border_width_top = 20
+border_width_right = 20
+border_width_bottom = 20
+border_color = Color(0.1218, 0.320353, 0.58, 1)
+border_blend = true
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+anti_aliasing_size = 1.646
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Dice" type="Control" parent="."]
+custom_minimum_size = Vector2(100, 100)
+anchors_preset = 0
+offset_left = 430.0
+offset_top = 220.0
+offset_right = 530.0
+offset_bottom = 320.0
+script = ExtResource("1_0fbet")
+number = 6
+metadata/_custom_type_script = "uid://xkybtopfmd8n"
+
+[node name="Control" type="Control" parent="."]
+anchors_preset = 0
+offset_right = 400.0
+offset_bottom = 300.0
+
+[node name="Panel2" type="Panel" parent="Control"]
+layout_mode = 0
+offset_right = 400.0
+offset_bottom = 75.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_0fbet")
+
+[node name="Panel" type="Panel" parent="Control"]
+layout_mode = 0
+offset_top = 75.0
+offset_right = 400.0
+offset_bottom = 300.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_qtu10")
+
+[node name="Label" type="Label" parent="Control/Panel"]
+layout_mode = 0
+offset_left = 60.0
+offset_top = 15.0
+offset_right = 340.0
+offset_bottom = 115.0
+theme_override_font_sizes/font_size = 35
+text = "Ações da 
+Emissora de TV"
+horizontal_alignment = 1
+vertical_alignment = 1
+uppercase = true

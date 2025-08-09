@@ -1,0 +1,9 @@
+[gd_resource type="GradientTexture2D" load_steps=2 format=3 uid="uid://bnj6uobfcakiq"]
+
+[sub_resource type="Gradient" id="Gradient_vsxua"]
+colors = PackedColorArray(0, 0, 0, 1, 0.35, 0.35, 0.35, 1)
+
+[resource]
+gradient = SubResource("Gradient_vsxua")
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 1)

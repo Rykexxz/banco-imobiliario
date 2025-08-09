@@ -1,0 +1,113 @@
+[gd_scene load_steps=11 format=3 uid="uid://b5vn7a7cp4ba1"]
+
+[ext_resource type="Script" uid="uid://i5fckas0144f" path="res://scripts/test.gd" id="1_2au82"]
+[ext_resource type="PackedScene" uid="uid://b3103g5i82p0q" path="res://scenes/Card.tscn" id="1_njov2"]
+[ext_resource type="PackedScene" uid="uid://dqlwua2q5klm5" path="res://scenes/Machinery.tscn" id="2_2au82"]
+[ext_resource type="FontFile" uid="uid://se53oj4obcvx" path="res://assets/fonts/Bungee-Regular.ttf" id="4_8tn2x"]
+[ext_resource type="Script" uid="uid://ciq0g82yb0iqt" path="res://scripts/classes/player.gd" id="5_iscks"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8tn2x"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 20
+border_width_top = 20
+border_width_right = 20
+border_width_bottom = 20
+border_color = Color(0.286275, 0.627451, 0.8, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2au82"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ivycn"]
+bg_color = Color(0.8, 0.95, 1, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0.219608, 0.466667, 0.709804, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2au82"]
+bg_color = Color(1, 1, 1, 1)
+draw_center = false
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0.2201, 0.46505, 0.71, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_aq4fw"]
+bg_color = Color(1, 1, 1, 1)
+draw_center = false
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0.288, 0.629333, 0.8, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_2au82")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 0
+offset_right = 960.0
+offset_bottom = 540.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_8tn2x")
+
+[node name="Card" parent="Panel" instance=ExtResource("1_njov2")]
+offset_left = 450.0
+offset_top = 251.0
+offset_right = 450.0
+offset_bottom = 251.0
+
+[node name="Machinery" parent="Panel" instance=ExtResource("2_2au82")]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.214
+offset_left = -275.0
+offset_right = 479.56
+
+[node name="Button" type="Button" parent="Panel"]
+layout_mode = 0
+offset_left = 743.0
+offset_top = 59.0
+offset_right = 843.0
+offset_bottom = 159.0
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_8tn2x")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/focus = SubResource("StyleBoxEmpty_2au82")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_ivycn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_2au82")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ivycn")
+theme_override_styles/normal = SubResource("StyleBoxFlat_aq4fw")
+toggle_mode = true
+text = "Put"
+
+[node name="Player" type="Node" parent="Panel"]
+script = ExtResource("5_iscks")
+lastNumber = 2
+metadata/_custom_type_script = "uid://ciq0g82yb0iqt"
