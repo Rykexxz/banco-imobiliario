@@ -9,6 +9,7 @@ class_name Dice
 		if is_node_ready:
 			update_dice()  # Atualiza quando o número muda
 
+signal finished
 signal modified
 static var t: bool = false:
 	set(v):
@@ -17,6 +18,10 @@ static var t: bool = false:
 var background: Panel
 var circle: Panel
 var balls: Array[Panel] = []
+
+func roll() -> void:
+	self.number = Util.generateRandomDice()
+	finished.emit()
 
 func _enter_tree() -> void:
 	custom_minimum_size = Vector2(100, 100)

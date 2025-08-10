@@ -109,5 +109,4 @@ text = "Put"
 
 [node name="Player" type="Node" parent="Panel"]
 script = ExtResource("5_iscks")
-lastNumber = 2
 metadata/_custom_type_script = "uid://ciq0g82yb0iqt"

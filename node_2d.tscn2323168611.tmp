@@ -1,0 +1,207 @@
+[gd_scene load_steps=15 format=3 uid="uid://cqaods1xkegk1"]
+
+[ext_resource type="Script" uid="uid://bmqj0j2bn5twl" path="res://node_2d.gd" id="1_wtcfe"]
+[ext_resource type="Script" uid="uid://n8mg7bbinblm" path="res://scripts/classes/board.gd" id="2_epypp"]
+[ext_resource type="Script" uid="uid://b5lplxt1fnv2h" path="res://panel.gd" id="3_0hol4"]
+[ext_resource type="Script" uid="uid://chjvhu2p36js5" path="res://dices.gd" id="4_q6r6c"]
+[ext_resource type="Script" uid="uid://xkybtopfmd8n" path="res://scripts/classes/dice.gd" id="5_kdubu"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4d7sh"]
+bg_color = Color(0.248229, 0.634587, 0.890972, 1)
+border_width_left = 25
+border_width_top = 25
+border_width_right = 25
+border_width_bottom = 25
+border_color = Color(0.2277, 0.55131, 0.69, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wtcfe"]
+bg_color = Color(0.324, 0.612, 0.9, 1)
+border_width_left = 15
+border_width_top = 15
+border_width_right = 15
+border_width_bottom = 15
+border_color = Color(0.2552, 0.50512, 0.88, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_wtcfe"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0e48y"]
+bg_color = Color(0.4176, 0.72, 0.4176, 1)
+border_width_left = 15
+border_width_top = 15
+border_width_right = 15
+border_width_bottom = 15
+border_color = Color(0.3904, 0.64, 0.3904, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_epypp"]
+bg_color = Color(0.1449, 0.63, 0.250005, 1)
+border_width_left = 15
+border_width_top = 15
+border_width_right = 15
+border_width_bottom = 15
+border_color = Color(0.0952, 0.56, 0.195907, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0hol4"]
+bg_color = Color(0.1656, 0.72, 0.28572, 1)
+border_width_left = 15
+border_width_top = 15
+border_width_right = 15
+border_width_bottom = 15
+border_color = Color(0.16, 0.64, 0.264, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_q6r6c"]
+bg_color = Color(0.72, 0.3456, 0.3456, 1)
+border_width_left = 15
+border_width_top = 15
+border_width_right = 15
+border_width_bottom = 15
+border_color = Color(0.64, 0.2816, 0.2816, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kdubu"]
+bg_color = Color(0.71, 0.1704, 0.1704, 1)
+border_width_left = 15
+border_width_top = 15
+border_width_right = 15
+border_width_bottom = 15
+border_color = Color(0.68, 0.1156, 0.1156, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_d21ai"]
+bg_color = Color(0.74, 0.1702, 0.1702, 1)
+border_width_left = 15
+border_width_top = 15
+border_width_right = 15
+border_width_bottom = 15
+border_color = Color(0.72, 0.1224, 0.1224, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_wtcfe")
+
+[node name="Board" type="Node" parent="."]
+script = ExtResource("2_epypp")
+metadata/_custom_type_script = "uid://n8mg7bbinblm"
+
+[node name="BackGround" type="Panel" parent="Board"]
+offset_right = 960.0
+offset_bottom = 540.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_4d7sh")
+
+[node name="Label" type="Label" parent="Board/BackGround"]
+layout_mode = 0
+offset_left = 55.0
+offset_top = 55.0
+offset_right = 214.0
+offset_bottom = 124.0
+theme_override_font_sizes/font_size = 50
+text = "Name:"
+
+[node name="Label2" type="Label" parent="Board/BackGround"]
+layout_mode = 0
+offset_left = 55.0
+offset_top = 140.0
+offset_right = 233.0
+offset_bottom = 209.0
+theme_override_font_sizes/font_size = 50
+text = "Money:"
+
+[node name="Popup" type="Panel" parent="Board"]
+visible = false
+offset_left = 448.0
+offset_top = 240.0
+offset_right = 928.0
+offset_bottom = 510.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_wtcfe")
+script = ExtResource("3_0hol4")
+
+[node name="Button" type="Button" parent="Board/Popup"]
+layout_mode = 0
+offset_left = 67.5
+offset_top = 85.0
+offset_right = 217.5
+offset_bottom = 185.0
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/focus = SubResource("StyleBoxEmpty_wtcfe")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_0e48y")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_epypp")
+theme_override_styles/hover = SubResource("StyleBoxFlat_0hol4")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_epypp")
+theme_override_styles/normal = SubResource("StyleBoxFlat_0hol4")
+text = "SIM"
+
+[node name="Button2" type="Button" parent="Board/Popup"]
+layout_mode = 0
+offset_left = 262.5
+offset_top = 85.0
+offset_right = 412.5
+offset_bottom = 185.0
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/focus = SubResource("StyleBoxEmpty_wtcfe")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_q6r6c")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_kdubu")
+theme_override_styles/hover = SubResource("StyleBoxFlat_d21ai")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kdubu")
+theme_override_styles/normal = SubResource("StyleBoxFlat_d21ai")
+text = "NÃO"
+
+[node name="Dices" type="Node" parent="Board"]
+script = ExtResource("4_q6r6c")
+
+[node name="Dice" type="Control" parent="Board/Dices"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 3
+anchors_preset = 0
+offset_left = 827.0
+offset_top = 35.0
+offset_right = 927.0
+offset_bottom = 135.0
+script = ExtResource("5_kdubu")
+metadata/_custom_type_script = "uid://xkybtopfmd8n"
+
+[node name="Dice2" type="Control" parent="Board/Dices"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 3
+anchors_preset = 0
+offset_left = 711.0
+offset_top = 35.0
+offset_right = 811.0
+offset_bottom = 135.0
+script = ExtResource("5_kdubu")
+metadata/_custom_type_script = "uid://xkybtopfmd8n"
